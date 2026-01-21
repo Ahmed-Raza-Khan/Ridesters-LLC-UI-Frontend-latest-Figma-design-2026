@@ -1,0 +1,523 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <title>RIDESTERS | RENT A CAR</title>
+        <!-- Required meta tags -->
+        <meta charset="utf-8" />
+        <meta
+            name="viewport"
+            content="width=device-width, initial-scale=1, shrink-to-fit=no"
+        />
+
+        <!-- Bootstrap CSS v5.2.1 -->
+        <link
+            href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+            rel="stylesheet"
+            integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN"
+            crossorigin="anonymous"
+        />
+        <link rel="stylesheet" href="assests/css/style.css">
+        <link rel="stylesheet" href="assests/css/rent.css">
+    </head>
+
+    <body>
+        <header>
+            <nav class="navbar navbar-expand-lg bg-white">
+                <div class="container mt-3">
+                    <a class="navbar-brand logo-main" href="index.html">RIDESTERS LLC</a>
+                    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                        <ul class="navbar-nav align-items-center gap-2">
+                            <li class="nav-item">
+                                <a class="nav-link text-nav-all" aria-current="page" href="index.html">Home</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link text-nav-all" href="aboutus.html">About</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link text-nav-all active custom-orange-link" href="rent.html">Rent A Car</a>
+                            </li>
+                            <li class="nav-item">
+                                <a class="nav-link text-nav-all" href="reviews.html">Reviews</a>
+                            </li>
+                            <li class="nav-item ms-lg-4">
+                                <a class="btn custom-orange-btn px-4 py-2 text-center justify-content-center align-items-center d-flex" href="contactus.html">Contact Us</a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </nav>
+        </header>
+
+
+        <main>
+            <section class="about-hero-section">
+                <div class="container-fluid d-flex flex-column justify-content-center align-items-center text-center hero-content-container">
+                    <h1 class="main-about-heading">Rent A CAR</h1>
+                    <p class="about-description-text">Home \ Rent A Car</p>
+                    <div class="orange-curve-divider">
+                        <img src="assests/images/Frame 3.png" alt="">
+                    </div>
+                </div>
+            </section>
+
+
+            <section class="shop-section py-5">
+                <!-- <div class="container py-lg-5"> -->
+                    <div class="row">
+                        <input type="checkbox" id="filterToggle" hidden>
+                            <label for="filterToggle" class="filter-toggle d-lg-none">
+                                Filters <img src="assests/images/filter image.png" alt="" class="label-image-filter">
+                            </label>
+                        <label for="filterToggle" class="filter-backdrop"></label>
+                        <aside class="col-lg-2 col-md-6 shop-sidebar ms-5">
+                            <div class="mb-4 search-cards ms-4">
+                                <div class="input-group">
+                                    <input type="text" class="form-control" placeholder="Search..." aria-label="Search">
+                                    <div class="input-group-text">
+                                        <img src="assests/images/search.svg" alt="">
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="p-4 mb-4">
+                                <h5 class="mb-3 range-heading">PRICE</h5>
+                                <input type="range" class="form-range" min="0" max="500" id="priceRange">
+                                <div class="d-flex justify-content-between mt-2">
+                                    <span class="price-range-text">Min.</span>
+                                    <span class="price-range-text">Max.</span>
+                                </div>
+                            </div>
+
+                            <div class="p-4 mb-4">
+                                <h5 class="mb-3 range-heading">CATEGORIES</h5>
+                                <ul class="list-unstyled">
+                                    <li class="mb-2">
+                                        <a href="#" class="text-decoration-none d-flex align-items-center gap-3 text-orange-checkon">
+                                            <img src="assests/images/iconCheck_on.svg" alt="">
+                                            All Cars
+                                        </a>
+                                    </li>
+                                    <li class="mb-2">
+                                        <a href="#" class="text-decoration-none d-flex align-items-center gap-3 disabled-link">
+                                            <img src="assests/images/iconCheck_off.svg" alt="">
+                                            Sedan
+                                        </a>
+                                    </li>
+                                    <li class="mb-2">
+                                        <a href="#" class="text-decoration-none d-flex align-items-center gap-3 disabled-link">
+                                            <img src="assests/images/iconCheck_off.svg" alt="">
+                                            Coupe
+                                        </a>
+                                    </li>
+                                    <li class="mb-2">
+                                        <a href="#" class="text-decoration-none d-flex align-items-center gap-3 disabled-link">
+                                            <img src="assests/images/iconCheck_off.svg" alt="">
+                                            4x4
+                                        </a>
+                                    </li>
+                                    <li class="mb-2">
+                                        <a href="#" class="text-decoration-none d-flex align-items-center gap-3 disabled-link">
+                                            <img src="assests/images/iconCheck_off.svg" alt="">
+                                            AWD
+                                        </a>
+                                    </li>
+                                    <li class="mb-2">
+                                        <a href="#" class="text-decoration-none d-flex align-items-center gap-3 disabled-link">
+                                            <img src="assests/images/iconCheck_off.svg" alt="">
+                                            RWD
+                                        </a>
+                                    </li>
+                                    <li class="mb-2">
+                                        <a href="#" class="text-decoration-none d-flex align-items-center gap-3 disabled-link">
+                                            <img src="assests/images/iconCheck_off.svg" alt="">
+                                            FWD
+                                        </a>
+                                    </li>
+                                </ul>
+                            </div>
+                        </aside>
+                    
+                        <div class="col-lg-8 container">
+                            <div class="row mb-4 align-items-center d-flex align-items-end justify-content-end">
+                                <div class="d-flex justify-content-end">
+                                    <label for="sort-by" class="me-2 d-flex align-items-center">Sort By:</label>
+                                    <select id="sort-by" class="form-select w-auto custom-select-style">
+                                        <option selected>Latest</option>
+                                        <option>Price: Low to High</option>
+                                        <option>Price: High to Low</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div class="row g-3 mb-4 align-items-center d-flex justify-content-center">
+                                <div class="col-6 col-md-4 col-lg-4">
+                                    <div class="card car-card h-100">
+                                        <div class="img-container">
+                                            <img src="assests/images/shopcar1on.png" class="card-img-top" alt="Ferrari 458 Italia">
+                                        </div>
+
+                                        <div class="card-body d-flex flex-column">
+                                            <h5 class="card-title car-title">Toyota Camry</h5>
+                                            
+                                            <div class="d-flex align-items-center mb-2 meta-info gap-2">
+                                                <img src="assests/images/user-img.png" alt="" class="user-shop-img">
+                                                    <span class="me-3">3 Passengers</span>
+                                                <img src="assests/images/gear-transition.png" alt="" class="user-shop-img">
+                                                    <span>Manual</span>
+                                            </div>
+
+                                            <p class="card-text description-text-shop2">
+                                                Lorem Ipsum has been the industry
+                                                standard dummy text ever since...
+                                            </p>
+
+                                            <div class="d-flex justify-content-between align-items-center mt-auto pt-3">
+                                                <span class="price-text">$200<span class="day-text">/Day</span></span>
+                                                <a href="#" class="btn book-now-btn">Book Now</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="col-6 col-md-4 col-lg-4">
+                                    <div class="card car-card h-100">
+                                        <div class="img-container">
+                                            <img src="assests/images/shopcar2or9.png" class="card-img-top" alt="Ferrari 458 Italia">
+                                        </div>
+                                        <div class="card-body d-flex flex-column">
+                                            <h5 class="card-title car-title">BMW 3 Series</h5>
+                                            
+                                            <div class="d-flex align-items-center mb-2 meta-info gap-2">
+                                                <img src="assests/images/user-img.png" alt="" class="user-shop-img">
+                                                    <span class="me-3">3 Passengers</span>
+                                                <img src="assests/images/gear-transition.png" alt="" class="user-shop-img">
+                                                    <span>Manual</span>
+                                            </div>
+
+                                            <p class="card-text description-text-shop2">
+                                                Lorem Ipsum has been the industry
+                                                standard dummy text ever since...
+                                            </p>
+
+                                            <div class="d-flex justify-content-between align-items-center mt-auto pt-3">
+                                                <span class="price-text">$200<span class="day-text">/Day</span></span>
+                                                <a href="#" class="btn book-now-btn">Book Now</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="col-6 col-md-4 col-lg-4">
+                                    <div class="card car-card h-100">
+                                        <div class="img-container">
+                                            <img src="assests/images/shopcar3.png" class="card-img-top" alt="Ferrari 458 Italia">
+                                        </div>
+                                        <div class="card-body d-flex flex-column">
+                                            <h5 class="card-title car-title">Mercedes-Benz E-Class</h5>
+                                            
+                                            <div class="d-flex align-items-center mb-2 meta-info gap-2">
+                                                <img src="assests/images/user-img.png" alt="" class="user-shop-img">
+                                                    <span class="me-3">3 Passengers</span>
+                                                <img src="assests/images/gear-transition.png" alt="" class="user-shop-img">
+                                                    <span>Manual</span>
+                                            </div>
+
+                                            <p class="card-text description-text-shop2">
+                                                Lorem Ipsum has been the industry
+                                                standard dummy text ever since...
+                                            </p>
+
+                                            <div class="d-flex justify-content-between align-items-center mt-auto pt-3">
+                                                <span class="price-text">$200<span class="day-text">/Day</span></span>
+                                                <a href="#" class="btn book-now-btn">Book Now</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="row g-3 mb-4 align-items-center d-flex justify-content-center">
+                                <div class="col-6 col-md-4 col-lg-4">
+                                    <div class="card car-card h-100">
+                                        <div class="img-container">
+                                            <img src="assests/images/shopcar4.png" class="card-img-top" alt="Ferrari 458 Italia">
+                                        </div>
+
+                                        <div class="card-body d-flex flex-column">
+                                            <h5 class="card-title car-title">Honda Civic</h5>
+                                            
+                                            <div class="d-flex align-items-center mb-2 meta-info gap-2">
+                                                <img src="assests/images/user-img.png" alt="" class="user-shop-img">
+                                                    <span class="me-3">3 Passengers</span>
+                                                <img src="assests/images/gear-transition.png" alt="" class="user-shop-img">
+                                                    <span>Manual</span>
+                                            </div>
+
+                                            <p class="card-text description-text-shop2">
+                                                Lorem Ipsum has been the industry
+                                                standard dummy text ever since...
+                                            </p>
+
+                                            <div class="d-flex justify-content-between align-items-center mt-auto pt-3">
+                                                <span class="price-text">$200<span class="day-text">/Day</span></span>
+                                                <a href="#" class="btn book-now-btn">Book Now</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="col-6 col-md-4 col-lg-4">
+                                    <div class="card car-card h-100">
+                                        <div class="img-container">
+                                            <img src="assests/images/shopcar5.png" class="card-img-top" alt="Ferrari 458 Italia">
+                                        </div>
+                                        <div class="card-body d-flex flex-column">
+                                            <h5 class="card-title car-title">Chevrolet Corvette</h5>
+                                            
+                                            <div class="d-flex align-items-center mb-2 meta-info gap-2">
+                                                <img src="assests/images/user-img.png" alt="" class="user-shop-img">
+                                                    <span class="me-3">3 Passengers</span>
+                                                <img src="assests/images/gear-transition.png" alt="" class="user-shop-img">
+                                                    <span>Manual</span>
+                                            </div>
+
+                                            <p class="card-text description-text-shop2">
+                                                Lorem Ipsum has been the industry
+                                                standard dummy text ever since...
+                                            </p>
+
+                                            <div class="d-flex justify-content-between align-items-center mt-auto pt-3">
+                                                <span class="price-text">$200<span class="day-text">/Day</span></span>
+                                                <a href="#" class="btn book-now-btn">Book Now</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="col-6 col-md-4 col-lg-4">
+                                    <div class="card car-card h-100">
+                                        <div class="img-container">
+                                            <img src="assests/images/shopcar6.png" class="card-img-top" alt="Ferrari 458 Italia">
+                                        </div>
+                                        <div class="card-body d-flex flex-column">
+                                            <h5 class="card-title car-title">Audi A4</h5>
+                                            
+                                            <div class="d-flex align-items-center mb-2 meta-info gap-2">
+                                                <img src="assests/images/user-img.png" alt="" class="user-shop-img">
+                                                    <span class="me-3">3 Passengers</span>
+                                                <img src="assests/images/gear-transition.png" alt="" class="user-shop-img">
+                                                    <span>Manual</span>
+                                            </div>
+
+                                            <p class="card-text description-text-shop2">
+                                                Lorem Ipsum has been the industry
+                                                standard dummy text ever since...
+                                            </p>
+
+                                            <div class="d-flex justify-content-between align-items-center mt-auto pt-3">
+                                                <span class="price-text">$200<span class="day-text">/Day</span></span>
+                                                <a href="#" class="btn book-now-btn">Book Now</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div class="row g-3 mb-4 align-items-center d-flex justify-content-center">
+                                <div class="col-6 col-md-4 col-lg-4">
+                                    <div class="card car-card h-100">
+                                        <div class="img-container">
+                                            <img src="assests/images/shopcar7.png" class="card-img-top" alt="Ferrari 458 Italia">
+                                        </div>
+
+                                        <div class="card-body d-flex flex-column">
+                                            <h5 class="card-title car-title">FERRARI 458 ITALIA</h5>
+                                            
+                                            <div class="d-flex align-items-center mb-2 meta-info gap-2">
+                                                <img src="assests/images/user-img.png" alt="" class="user-shop-img">
+                                                    <span class="me-3">3 Passengers</span>
+                                                <img src="assests/images/gear-transition.png" alt="" class="user-shop-img">
+                                                    <span>Manual</span>
+                                            </div>
+
+                                            <p class="card-text description-text-shop2">
+                                                Lorem Ipsum has been the industry
+                                                standard dummy text ever since...
+                                            </p>
+
+                                            <div class="d-flex justify-content-between align-items-center mt-auto pt-3">
+                                                <span class="price-text">$200<span class="day-text">/Day</span></span>
+                                                <a href="#" class="btn book-now-btn">Book Now</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="col-6 col-md-4 col-lg-4">
+                                    <div class="card car-card h-100">
+                                        <div class="img-container">
+                                            <img src="assests/images/shopcar8.png" class="card-img-top" alt="Ferrari 458 Italia">
+                                        </div>
+                                        <div class="card-body d-flex flex-column">
+                                            <h5 class="card-title car-title">Ford Mustang</h5>
+                                            
+                                            <div class="d-flex align-items-center mb-2 meta-info gap-2">
+                                                <img src="assests/images/user-img.png" alt="" class="user-shop-img">
+                                                    <span class="me-3">3 Passengers</span>
+                                                <img src="assests/images/gear-transition.png" alt="" class="user-shop-img">
+                                                    <span>Manual</span>
+                                            </div>
+
+                                            <p class="card-text description-text-shop2">
+                                                Lorem Ipsum has been the industry
+                                                standard dummy text ever since...
+                                            </p>
+
+                                            <div class="d-flex justify-content-between align-items-center mt-auto pt-3">
+                                                <span class="price-text">$200<span class="day-text">/Day</span></span>
+                                                <a href="#" class="btn book-now-btn">Book Now</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="col-6 col-md-4 col-lg-4">
+                                    <div class="card car-card h-100">
+                                        <div class="img-container">
+                                            <img src="assests/images/shopcar2or9.png" class="card-img-top" alt="Ferrari 458 Italia">
+                                        </div>
+                                        <div class="card-body d-flex flex-column">
+                                            <h5 class="card-title car-title">BMW 3 Series</h5>
+                                            
+                                            <div class="d-flex align-items-center mb-2 meta-info gap-2">
+                                                <img src="assests/images/user-img.png" alt="" class="user-shop-img">
+                                                    <span class="me-3">3 Passengers</span>
+                                                <img src="assests/images/gear-transition.png" alt="" class="user-shop-img">
+                                                    <span>Manual</span>
+                                            </div>
+
+                                            <p class="card-text description-text-shop2">
+                                                Lorem Ipsum has been the industry
+                                                standard dummy text ever since...
+                                            </p>
+
+                                            <div class="d-flex justify-content-between align-items-center mt-auto pt-3">
+                                                <span class="price-text">$200<span class="day-text">/Day</span></span>
+                                                <a href="#" class="btn book-now-btn">Book Now</a>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                <!-- </div> -->
+
+                <nav aria-label="Page navigation example" class="mt-5">
+                    <ul class="pagination justify-content-center">
+                        <li class="page-item disabled">
+                            <a class="page-link" href="#" aria-label="Previous">
+                                <img src="assests/images/orange-arrow-left.svg" alt="">
+                            </a>
+                        </li>
+                        <li class="page-item"><a class="page-link" href="#">Page</a></li>
+                        <li class="page-item disabled-5"><a class="page-link" href="#">5</a></li>
+                        <li class="page-item"><a class="page-link" href="#">of 80</a></li>
+                        <li class="page-item active">
+                            <a class="page-link" href="#" aria-label="Next" style="background-color: #FF6E1D;">
+                                <img src="assests/images/dark-right-arrow.svg" alt="">
+                            </a>
+                        </li>
+                    </ul>
+                </nav>
+                
+            </section>
+        </main>
+        
+        
+        <footer class="site-footer pt-5 pb-3">
+            <div class="container">
+                
+                <div class="row align-items-center mb-4">
+                    <div class="col-md-6">
+                        <h4 class="logo-text-footer">RIDESTERS LLC</h4>
+                    </div>
+                    <div class="col-md-6 text-md-end social-icons">
+                        <a href="#" class="social-icon-link me-2"><img src="assests/images/social-link1.png" alt=""></a>
+                        <a href="#" class="social-icon-link me-2"><img src="assests/images/social-link2.png" alt=""> </a>
+                        <a href="#" class="social-icon-link me-2"><img src="assests/images/social-link3.png" alt=""></a>
+                        <a href="#" class="social-icon-link"><img src="assests/images/social-link4.png" alt=""></a>
+                    </div>
+                </div>
+
+                <hr class="footer-divider my-4">
+
+                <div class="row pt-3 pb-4">
+                    
+                    <div class="col-md-2 col-sm-6 mb-4">
+                        <h6 class="footer-heading text-orange">LINKS</h6>
+                        <ul class="list-unstyled footer-links">
+                            <li><a href="#">Home</a></li>
+                            <li><a href="#">About Us</a></li>
+                            <li><a href="#">Rent A Car</a></li>
+                            <li><a href="#">Reviews</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="col-md-2 col-sm-6 mb-4">
+                        <h6 class="footer-heading text-orange">INFO</h6>
+                        <ul class="list-unstyled footer-links">
+                            <li><a href="#">FAQ's</a></li>
+                            <li><a href="#">Contact Us</a></li>
+                            <li><a href="#">Privacy Policy</a></li>
+                            <li><a href="#">Terms & Conditions</a></li>
+                        </ul>
+                    </div>
+
+                    <div class="col-md-3 col-sm-6 mb-4">
+                        <h6 class="footer-heading text-orange">CONTACT</h6>
+                        <p class="contact-info">+123 456 7890</p>
+                        <p class="contact-info">info@websitename.com</p>
+                        <p class="contact-info">123 Business St, Area Name,<br> Zip State/Country</p>
+                    </div>
+
+                    <div class="col-md-4 col-sm-6 mb-4">
+                        <h6 class="footer-heading text-orange">NEWSLETTER</h6>
+                        <p class="newsletter-desc-email">Be the first to get exclusive offers and the latest news.</p>
+                        <form>
+                            <div class="input-group mb-3">
+                                <input type="email" class="form-control newsletter-input" placeholder="Type your email here..." aria-label="Type your email here...">
+                            </div>
+                            <button class="btn custom-orange-btn-footer" type="submit">Subscribe Now</button>
+                        </form>
+                    </div>
+                </div>
+
+                <hr class="footer-divider my-4">
+
+                <div class="row">
+                    <div class="col text-center">
+                        <p class="copyright-text mb-1">Copyrights &copy; 2023 - Ridesters LLC. All Rights Reserved.</p>
+                    </div>
+                </div>
+            </div>
+        </footer>
+        
+        
+        <!-- Bootstrap JavaScript Libraries -->
+        <script
+            src="https://cdn.jsdelivr.net/npm/@popperjs/core@2.11.8/dist/umd/popper.min.js"
+            integrity="sha384-I7E8VVD/ismYTF4hNIPjVp/Zjvgyol6VFvRkX/vR+Vc4jQkC+hVqc2pM8ODewa9r"
+            crossorigin="anonymous"
+        ></script>
+
+        <script
+            src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.min.js"
+            integrity="sha384-BBtl+eGJRgqQAUMxJ7pMwbEyER4l1g+O15P+16Ep7Q9Q+zqX6gSbd85u4mG4QzX+"
+            crossorigin="anonymous"
+        ></script>
+    </body>
+</html>
