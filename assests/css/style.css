@@ -59,9 +59,12 @@
     line-height: 14px;
     font-family: var(--font-montserrat);
     background-color: var(--riders-orange);
-    /* border-color: var(--riders-orange); */
     border-radius: 5px;
     color: var(--font-white);
+}
+
+.custom-orange-btn:hover{
+    border: 2px solid var(--riders-orange);
 }
 
 @media (max-width: 992px) {
@@ -182,6 +185,10 @@ h1 span{
     color: var(--font-white);
     border: none;
     border-radius: 5px;
+}
+
+.custom-orange-btn-book:hover {
+    border: 2px solid var(--riders-orange);
 }
 
 .car-section-image{
@@ -670,6 +677,10 @@ h1 span{
     border: none;
 }
 
+.custom-orange-btn-car-sec:hover{
+    border: 1px solid var(--riders-orange);
+}
+
 @media (max-width: 991px) {
 
     .feature-section {
@@ -851,10 +862,9 @@ h1 span{
     align-items: center;
 }
 
-/* .book-now-btn:hover {
-    background-color: #e65c00;
-    color: white;
-} */
+.book-now-btn:hover {
+    border: 2px solid var(--riders-orange);
+}
 
 .custom-orange-btn-shop {
     font-family: var(--font-montserrat);
@@ -869,6 +879,18 @@ h1 span{
     border-radius: 5px;
     width: 190px;
     height: 50px;
+}
+
+.custom-orange-btn-shop:hover{
+    font-family: var(--font-montserrat);
+    border: 1px solid var(--riders-orange);
+    border-radius: 5px;
+    width: 210px;
+    height: 50px;
+    font-weight: 500;
+    font-style: 'medium';
+    font-size: 14px;
+    line-height: 14px;
 }
 
 @media (max-width: 1199px) {
@@ -1150,6 +1172,24 @@ h1 span{
     background-color: var(--hero-heading);
     border: none;
     color: var(--font-white);
+    border-radius: 5px;
+    font-family: var(--font-montserrat);
+    font-size: 14px;
+    line-height: 14px;
+    font-style: 'medium';
+    font-weight: 500;
+    text-transform: capitalize;
+    width: 170px;
+    height: 55px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.custom-dark-btn:hover {
+    background-color: var(--font-white);
+    border: 2px solid var(--hero-heading);
+    color: var(--riders-orange);
     border-radius: 5px;
     font-family: var(--font-montserrat);
     font-size: 14px;
